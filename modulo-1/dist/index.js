@@ -1,0 +1,11 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const math_utils_1 = require("./math-utils");
+let datos = [7, 16, 21, 95];
+let vacio = [];
+console.log("Media:", (0, math_utils_1.calcularMedia)(datos));
+console.log("Mediana:", (0, math_utils_1.calcularMediana)(datos));
+console.log("Sin atípicos:", (0, math_utils_1.filtrarAtipicos)(datos, 30));
+console.log("Media vacío:", (0, math_utils_1.calcularMedia)(vacio));
+console.log("Mediana vacío:", (0, math_utils_1.calcularMediana)(vacio));
+console.log("Atípicos vacío:", (0, math_utils_1.filtrarAtipicos)(vacio, 30));
